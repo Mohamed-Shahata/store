@@ -83,7 +83,7 @@ export default function RootLayout({
         <NextTopLoader color="hsl(42 65% 52%)" height={3} showSpinner={false} />
         <ThemeProvider
           attribute="class"
-          defaultTheme="light"
+          defaultTheme="dark"
           enableSystem={false}
           disableTransitionOnChange
         >
